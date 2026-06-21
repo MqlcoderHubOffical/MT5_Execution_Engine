@@ -1,4 +1,4 @@
-# MT5 Execution Rules Engine (Demo)
+# MT5 Execution Rules Engine
 
 A simulated broker-side trade processing engine in C++17 that mirrors how a
 real **MT5 Manager API** plugin evaluates incoming orders: rule checks →
