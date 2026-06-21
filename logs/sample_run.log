@@ -1,0 +1,92 @@
+[2026-06-21 13:04:01] === MT5 Execution Rules Engine (Demo) starting ===
+[2026-06-21 13:04:01] Config: max_lot=5.000000 max_spread_points=20 max_daily_loss=1000.000000 max_exposure_per_symbol=10.000000 max_open_trades=12
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1001 SELL XAUUSD 1.37 lot @ 1598.59
+[2026-06-21 13:04:01] RULE CHECK: FAIL (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] DECISION: REJECTED (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1002 SELL USDJPY 3.18 lot @ 205.85
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1003 BUY EURUSD 2.4 lot @ 293.73
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1004 SELL BTCUSD 0.49 lot @ 1480.38
+[2026-06-21 13:04:01] RULE CHECK: FAIL (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] DECISION: REJECTED (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1005 SELL BTCUSD 0.11 lot @ 2034.04
+[2026-06-21 13:04:01] RULE CHECK: FAIL (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] DECISION: REJECTED (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1006 SELL GBPUSD 4.32 lot @ 15.48
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1007 BUY XAUUSD 3.72 lot @ 820.32
+[2026-06-21 13:04:01] RULE CHECK: FAIL (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] DECISION: REJECTED (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1008 BUY EURUSD 6.82 lot @ 477.95
+[2026-06-21 13:04:01] RULE CHECK: FAIL (volume 6.82 exceeds max_lot 5)
+[2026-06-21 13:04:01] DECISION: REJECTED (volume 6.82 exceeds max_lot 5)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1009 BUY XAUUSD 4.37 lot @ 784.66
+[2026-06-21 13:04:01] RULE CHECK: FAIL (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] DECISION: REJECTED (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1010 SELL USDJPY 3.32 lot @ 1763.02
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1011 SELL USDJPY 3.21 lot @ 28.18
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1012 SELL BTCUSD 3.99 lot @ 790.72
+[2026-06-21 13:04:01] RULE CHECK: FAIL (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] DECISION: REJECTED (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1013 BUY GBPUSD 1.69 lot @ 494.86
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1014 SELL XAUUSD 4.31 lot @ 1708.22
+[2026-06-21 13:04:01] RULE CHECK: FAIL (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] DECISION: REJECTED (spread 35pts exceeds max_spread_points 20)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1015 BUY EURUSD 2.8 lot @ 374.4
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: APPROVED
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1016 SELL USDJPY 3.03 lot @ 427.07
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: MODIFIED (volume reduced to stay within symbol exposure limit)
+[2026-06-21 13:04:01] SIMULATED PNL EVENT: -66.150000 (running daily P/L: -66.150000)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1017 BUY GBPUSD 5.91 lot @ 922.55
+[2026-06-21 13:04:01] RULE CHECK: FAIL (volume 5.91 exceeds max_lot 5)
+[2026-06-21 13:04:01] DECISION: REJECTED (volume 5.91 exceeds max_lot 5)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1018 BUY BTCUSD 6.49 lot @ 1491.18
+[2026-06-21 13:04:01] RULE CHECK: FAIL (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] DECISION: REJECTED (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1019 BUY BTCUSD 4.04 lot @ 1068.19
+[2026-06-21 13:04:01] RULE CHECK: FAIL (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] DECISION: REJECTED (BTCUSD is on the blocked symbol list)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1020 SELL EURUSD 5.93 lot @ 1532.26
+[2026-06-21 13:04:01] RULE CHECK: FAIL (volume 5.93 exceeds max_lot 5)
+[2026-06-21 13:04:01] DECISION: REJECTED (volume 5.93 exceeds max_lot 5)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1021 SELL GBPUSD 4.15 lot @ 1978.81
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: MODIFIED (volume reduced to stay within symbol exposure limit)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] ORDER RECEIVED: client=1022 SELL GBPUSD 2 lot @ 608.06
+[2026-06-21 13:04:01] RULE CHECK: PASS (symbol OK, lot size OK, spread OK, trading hours OK)
+[2026-06-21 13:04:01] DECISION: REJECTED (symbol exposure limit reached)
+[2026-06-21 13:04:01] ---
+[2026-06-21 13:04:01] === Simulation complete ===

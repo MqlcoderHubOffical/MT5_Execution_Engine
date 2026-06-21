@@ -1,0 +1,21 @@
+{
+  "max_lot": 5.0,
+  "max_spread_points": 20,
+  "max_leverage": 500,
+  "max_daily_loss": 1000.0,
+  "max_exposure_per_symbol": 10.0,
+  "max_open_trades": 12,
+  "allowed_symbols": ["EURUSD", "GBPUSD", "XAUUSD", "USDJPY"],
+  "blocked_symbols": ["BTCUSD"],
+  "trading_hours": {
+    "start": "00:00",
+    "end": "23:59"
+  },
+  "simulated_spreads": {
+    "EURUSD": 12,
+    "GBPUSD": 15,
+    "XAUUSD": 35,
+    "USDJPY": 10,
+    "BTCUSD": 60
+  }
+}
